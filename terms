@@ -1,36 +1,65 @@
-# Terms of Service
+<!DOCTYPE html>
 
-**Effective Date:** April 30, 2026
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 40px;
+            max-width: 900px;
+            color: #333;
+        }
+        h1, h2 {
+            color: #222;
+        }
+        h1 {
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+        p {
+            margin: 10px 0;
+        }
+        .container {
+            margin: auto;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>Terms of Service</h1>
+    <p><strong>Effective Date:</strong> April 30, 2026</p>
 
-## 1. Introduction
+```
+<h2>1. Introduction</h2>
+<p>Welcome to our mobile application. By accessing or using our app, you agree to be bound by these Terms of Service.</p>
 
-Welcome to our mobile application. By using this app, you agree to these Terms of Service.
+<h2>2. Use of the App</h2>
+<p>This application allows users to connect their Google account and read Gmail messages (with user consent) to extract relevant information such as financial or transactional details.</p>
 
-## 2. Use of the App
+<h2>3. User Consent</h2>
+<p>By signing in with your Google account, you explicitly grant permission to access your Gmail data in accordance with our Privacy Policy.</p>
 
-This app is designed to read Gmail messages (with user permission) and extract relevant information such as financial or transaction details.
+<h2>4. Data Usage</h2>
+<p>We only access and process Gmail data necessary for the app’s functionality. We do not sell, rent, or share your personal data with third parties.</p>
 
-## 3. User Consent
+<h2>5. User Responsibilities</h2>
+<p>You agree to use this application only for lawful purposes and not to misuse or attempt to disrupt the service.</p>
 
-By signing in with your Google account, you authorize the app to access your Gmail data as described in the Privacy Policy.
+<h2>6. Limitation of Liability</h2>
+<p>We are not responsible for any damages, losses, or issues arising from the use of this application.</p>
 
-## 4. Data Usage
+<h2>7. Changes to Terms</h2>
+<p>We may update these Terms of Service from time to time. Continued use of the app indicates acceptance of any updated terms.</p>
 
-We only use Gmail data to provide app functionality. We do not sell or share your personal data with third parties.
+<h2>8. Contact Information</h2>
+<p>If you have any questions about these Terms, please contact us at:</p>
+<p><strong>itssashok@gmail.com</strong></p>
+```
 
-## 5. User Responsibilities
-
-You agree to use this app only for lawful purposes and not misuse the service.
-
-## 6. Limitation of Liability
-
-We are not responsible for any loss or damage resulting from the use of this app.
-
-## 7. Changes to Terms
-
-We may update these terms from time to time. Continued use of the app means you accept the updated terms.
-
-## 8. Contact
-
-If you have questions, contact us at:
-[your-email@example.com](mailto:your-email@example.com)
+</div>
+</body>
+</html>
